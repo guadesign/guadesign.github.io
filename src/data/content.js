@@ -8,7 +8,6 @@ import flash1 from '../assets/flash-1.jpg'
 import flash2 from '../assets/flash-2.jpg'
 import flash3 from '../assets/flash-3.jpg'
 import flash4 from '../assets/flash-4.jpg'
-import flash5 from '../assets/flash-5.jpg'
 
 import pw1 from '../assets/pw-1.jpg'
 import pw2 from '../assets/pw-2.jpg'
@@ -154,7 +153,6 @@ export const experiencia = [
       { img: flash2 },
       { img: flash3 },
       { img: flash4 },
-      { img: flash5 },
     ],
   },
   {
