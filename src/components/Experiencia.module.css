@@ -12,7 +12,12 @@
   margin-bottom: 3rem;
 }
 
+/* Cada puesto: texto a la izquierda, imágenes a la derecha (como Sobre mí) */
 .block {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
   margin-bottom: 4rem;
   padding-bottom: 4rem;
   border-bottom: 1px solid rgba(255,255,255,0.1);
@@ -20,7 +25,10 @@
 .block:last-child {
   border-bottom: none;
   margin-bottom: 0;
+  padding-bottom: 0;
 }
+
+.textoCol { padding-top: 0.25rem; }
 
 .header {
   display: flex;
@@ -56,8 +64,7 @@
   font-size: 1.05rem;
   line-height: 1.8;
   color: #ccc;
-  max-width: 680px;
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
 }
 
 .links {
@@ -65,7 +72,6 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
-  margin: -1rem 0 2.5rem;
 }
 .linksLabel {
   font-size: 0.85rem;
@@ -87,22 +93,28 @@
 .linkBtn:nth-of-type(2) { background: var(--sky); border-color: var(--sky); }
 .linkBtn:hover { background: var(--lime); border-color: var(--lime); }
 
-.instagramGrid {
+/* Imágenes */
+.imagenesCol {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  grid-template-columns: 1fr 1fr;
   gap: 1rem;
 }
 
 .postWrapper {
   position: relative;
   aspect-ratio: 1 / 1;
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
   background: #1c1c1c;
   display: block;
-  transition: transform 0.3s, box-shadow 0.3s;
 }
-.postWrapper:hover {
+/* Si quedan imágenes impares, la última ocupa todo el ancho */
+.imagenesCol > .postWrapper:last-child:nth-child(odd) {
+  grid-column: span 2;
+  aspect-ratio: 2 / 1;
+}
+.postLink { transition: transform 0.3s, box-shadow 0.3s; }
+.postLink:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0,0,0,0.3);
 }
@@ -124,7 +136,7 @@
   opacity: 0;
   transition: opacity 0.3s;
 }
-.postWrapper:hover .overlay { opacity: 1; }
+.postLink:hover .overlay { opacity: 1; }
 
 .instaBtn {
   background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
@@ -137,37 +149,10 @@
   letter-spacing: 0.5px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .experiencia { padding: 4rem 1.5rem; }
-  .block { margin-bottom: 3rem; padding-bottom: 3rem; }
-  .links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  margin: -1rem 0 2.5rem;
-}
-.linksLabel {
-  font-size: 0.85rem;
-  opacity: 0.6;
-  margin-right: 0.25rem;
-}
-.linkBtn {
-  display: inline-block;
-  padding: 0.55rem 1.2rem;
-  border-radius: 999px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  text-decoration: none;
-  color: var(--dark);
-  background: var(--pink);
-  border: 2px solid var(--pink);
-  transition: background 0.2s, border-color 0.2s;
-}
-.linkBtn:nth-of-type(2) { background: var(--sky); border-color: var(--sky); }
-.linkBtn:hover { background: var(--lime); border-color: var(--lime); }
-
-.instagramGrid { grid-template-columns: repeat(2, 1fr); }
+  .block { grid-template-columns: 1fr; gap: 2rem; margin-bottom: 3rem; padding-bottom: 3rem; }
+  .textoCol { position: static; }
   .nombre { font-size: 1.3rem; }
-  .overlay { background: rgba(0,0,0,0.15); opacity: 1; }
+  .imagenesCol { gap: 0.75rem; }
 }

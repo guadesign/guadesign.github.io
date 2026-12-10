@@ -20,13 +20,17 @@ export default function Sobre({ lang }) {
         <div className={`${styles.tituloCol} fade-in`}>
           <h2 className={styles.h2}>
             {lang === 'es'
-              ? <><em>Diseñadora</em><br />multimedial con<br />criterio estético.</>
-              : <>Multimedia<br /><em>designer</em> with<br />aesthetic vision.</>
+              ? <>Le doy <em>forma</em><br />a las ideas.</>
+              : <>Giving ideas<br />their <em>shape</em>.</>
             }
           </h2>
         </div>
         <div className={`${styles.contenidoCol} fade-in`}>
-          <p className={styles.bio}>{labels.sobreBio[lang]}</p>
+          <div className={styles.bio}>
+            {labels.sobreBio[lang].map((parrafo, i) => (
+              <p key={i} className={i === 0 ? styles.saludo : undefined}>{parrafo}</p>
+            ))}
+          </div>
           <div className={styles.skillsGrid}>
             {skills[lang].map(s => (
               <div key={s} className={styles.chip}>{s}</div>

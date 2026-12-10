@@ -94,8 +94,16 @@ export const labels = {
 
   sobreLabel: { es: '01 — Sobre mí', en: '01 — About me' },
   sobreBio: {
-    es: 'Soy Guada, licenciada en Diseño Multimedial (UNSTA, Tucumán). Con más de 3 años de experiencia en identidad visual, motion design y contenido para redes sociales, trabajé en contextos de agencia, empresa y freelance gestionando múltiples marcas en simultáneo. Domino la suite Adobe y tengo criterio estético, atención al detalle y capacidad para adaptarme a distintos lenguajes de marca.',
-    en: 'I am Guada, a Multimedia Design graduate (UNSTA, Tucumán). With over 3 years of experience in visual identity, motion design and social media content, I have worked across agency, corporate and freelance settings managing multiple brands simultaneously. I work with the full Adobe suite and bring aesthetic sensibility, attention to detail and the ability to adapt to different brand languages.',
+    es: [
+      '¡Hola! Soy Guada, diseñadora multimedial.',
+      'Me gusta darle forma a las ideas y encontrar la manera de que lo que queremos contar se entienda y tenga onda. Hoy trabajo en Grupo Prowork, entre catálogos, redes, campañas y web.',
+      'Disfruto pensar una idea con otras personas, probar cómo llevarla al diseño y verla finalmente publicada. Busco que cada pieza tenga una intención y responda a lo que la marca necesita comunicar.',
+    ],
+    en: [
+      "Hi! I'm Guada, a multimedia designer.",
+      "I love giving shape to ideas and finding the way to make what we want to say clear and full of personality. Today I work at Grupo Prowork, across catalogs, social media, campaigns and web.",
+      "I enjoy thinking through an idea with other people, figuring out how to bring it into design and finally seeing it published. I want every piece to have an intention and respond to what the brand needs to communicate.",
+    ],
   },
 
   labelProyectos:  { es: '02 — Proyectos',      en: '02 — Projects' },
@@ -142,11 +150,11 @@ export const experiencia = [
       en: 'I created Grupo Flash\'s visual identity from scratch (logo, visual system and institutional applications). I handled all motion and video for the group\'s three brands (Flash, Logísticas Especiales and Mis Envíos), including shooting and editing reels and carousels. I designed the content strategy for Mis Envíos (Argentina and Bolivia) and the print stationery for all three brands.',
     },
     posts: [
-      { img: flash1, url: 'https://www.instagram.com/p/DIy7yJiuhGk/' },
-      { img: flash2, url: 'https://www.instagram.com/misenvios/p/DLm20PttFLU/' },
-      { img: flash3, url: 'https://www.instagram.com/p/DFu2dTDRFkE/' },
-      { img: flash4, url: 'https://www.instagram.com/misenvios/p/DKudWIxMcw-/' },
-      { img: flash5, url: 'https://www.instagram.com/p/DLFm_P3ur2y/' },
+      { img: flash1 },
+      { img: flash2 },
+      { img: flash3 },
+      { img: flash4 },
+      { img: flash5 },
     ],
   },
   {
