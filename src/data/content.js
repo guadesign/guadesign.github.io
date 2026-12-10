@@ -125,8 +125,8 @@ export const experiencia = [
     nombre: 'Grupo Prowork',
     rol: { es: 'Diseñadora gráfica', en: 'Graphic Designer' },
     desc: {
-      es: 'Gestiono de forma autónoma el diseño y el contenido de la marca en Argentina y Chile, y soy responsable de la evolución de su identidad visual. Sostengo un flujo constante de contenido (feed, historias, reels y mailing semanal), motion graphics, catálogos y fichas técnicas. Diseño los banners de la web, el Marketing Review del equipo comercial e imágenes de producto y mockups con diseño e IA.',
-      en: 'I independently manage the brand\'s design and content for Argentina and Chile, and I\'m responsible for evolving its visual identity. I keep a steady flow of content (feed, stories, reels and a weekly newsletter), motion graphics, catalogs and product sheets. I design the website banners, the sales team\'s Marketing Review, and product images and mockups using design and AI tools.',
+      es: 'Gestiono de forma autónoma el diseño y la comunicación visual de Grupo Prowork para Argentina y Chile. Trabajo en la evolución de la identidad visual, el manual de marca y las plantillas de comunicación, y desarrollo campañas de marketing B2B para lanzamientos, acciones comerciales y fechas clave. Planifico y diseño contenidos para Instagram y LinkedIn —publicaciones, historias, carruseles y reels—, además de producir videos y motion graphics. También diseño y maqueto catálogos, newsletters, fichas técnicas, presentaciones comerciales y materiales editoriales; desarrollo banners y recursos visuales para la web, imágenes de producto, fotomontajes y mockups con herramientas de diseño e IA. Creo materiales para el equipo comercial, como el Marketing Review con oportunidades de campaña, ferias y propuestas de comunicación, y redacto y adapto textos para piezas digitales y de venta.',
+      en: 'I independently manage the design and visual communication of Grupo Prowork across Argentina and Chile. I contribute to the evolution of its visual identity, brand guidelines and communication templates, and develop B2B marketing campaigns for launches, sales initiatives and key dates. I plan and design content for Instagram and LinkedIn —posts, stories, carousels and reels— as well as video and motion graphics. I also design and lay out catalogs, newsletters, technical sheets, sales presentations and editorial materials; create website banners and visual assets, product imagery, photomontages and mockups using design and AI tools. I produce materials for the sales team, including a Marketing Review with campaign opportunities, trade fairs and communication proposals, and write and adapt copy for digital and sales materials.',
     },
     links: [
       { label: { es: 'Instagram de Prowork', en: 'Prowork on Instagram' }, url: 'https://www.instagram.com/prowork.merchandising/' },
@@ -143,10 +143,10 @@ export const experiencia = [
     id: 2,
     periodo: { es: 'Sept 2024 — Ago 2025', en: 'Sept 2024 — Aug 2025' },
     nombre: 'Grupo Flash',
-    rol: { es: 'Diseñadora gráfica', en: 'Graphic Designer' },
+    rol: { es: 'Diseñadora multimedial', en: 'Multimedia Designer' },
     desc: {
-      es: 'Creé desde cero la identidad visual de Grupo Flash (logotipo, sistema visual y aplicaciones institucionales). Estuve a cargo de todo el motion y video de las tres marcas del grupo (Flash, Logísticas Especiales y Mis Envíos), incluyendo filmación y edición de reels y carruseles. Diseñé la estrategia de contenido de Mis Envíos (Argentina y Bolivia) y la papelería impresa de las tres marcas.',
-      en: 'I created Grupo Flash\'s visual identity from scratch (logo, visual system and institutional applications). I handled all motion and video for the group\'s three brands (Flash, Logísticas Especiales and Mis Envíos), including shooting and editing reels and carousels. I designed the content strategy for Mis Envíos (Argentina and Bolivia) and the print stationery for all three brands.',
+      es: 'Desarrollé la identidad visual de Grupo Flash desde cero, incluyendo logotipo, sistema gráfico y aplicaciones institucionales. Produje contenido gráfico y audiovisual para Flash, Logísticas Especiales y Mis Envíos: motion graphics, videos, filmación y edición de reels, carruseles y piezas para redes sociales. Planifiqué los contenidos de Mis Envíos para Argentina y Bolivia y diseñé papelería corporativa, materiales impresos y folletería comercial para las tres marcas, con foco en Logísticas Especiales.',
+      en: 'I developed Grupo Flash’s visual identity from scratch, including its logo, graphic system and institutional applications. I produced graphic and audiovisual content for Flash, Logísticas Especiales and Mis Envíos: motion graphics, videos, filming and editing reels, carousels and social media assets. I planned content for Mis Envíos in Argentina and Bolivia and designed corporate stationery, printed materials and commercial brochures for all three brands, with a focus on Logísticas Especiales.',
     },
     posts: [
       { img: flash1 },
@@ -157,12 +157,12 @@ export const experiencia = [
   },
   {
     id: 3,
-    periodo: { es: 'Jun 2022 — Oct 2023', en: 'Jun 2022 — Oct 2023' },
+    periodo: { es: 'Jul 2022 — Oct 2023', en: 'Jul 2022 — Oct 2023' },
     nombre: 'Servicios CEO — UNSTA',
-    rol: { es: 'Diseñadora gráfica y multimedial', en: 'Graphic & Multimedia Designer' },
+    rol: { es: 'Equipo de diseño', en: 'Design Team' },
     desc: {
-      es: 'Diseño y producción de contenido multimedia para campañas institucionales, admisiones y comunicación universitaria. Desarrollo de piezas gráficas, animaciones, videos y recursos adaptados a múltiples plataformas y públicos.',
-      en: 'Design and production of multimedia content for institutional campaigns, admissions and university communications. Development of graphic pieces, animations, videos and assets adapted to multiple platforms and audiences.',
+      es: 'Produje contenido gráfico y multimedia para campañas de admisión y comunicación institucional, en colaboración con el equipo de diseño. Diseñé piezas para comunicación interna y externa y desarrollé spots, videos, animaciones y GIFs para distintos canales. Adapté contenidos a múltiples formatos y soportes, y trabajé en la producción simultánea de piezas para distintas campañas, sosteniendo la continuidad de la comunicación institucional y los plazos de entrega.',
+      en: 'I produced graphic and multimedia content for admissions campaigns and institutional communications, collaborating with the design team. I designed internal and external communication assets and created spots, videos, animations and GIFs for different channels. I adapted content to multiple formats and media, working on several campaign deliverables simultaneously while maintaining consistent institutional communication and meeting deadlines.',
     },
     posts: [
       { img: unsta1, url: 'https://www.instagram.com/p/CgCsOeElajD/' },
