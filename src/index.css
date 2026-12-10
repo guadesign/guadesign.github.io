@@ -1,12 +1,11 @@
 :root {
-  --yellow: #F5C842;
-  --orange: #E8651A;
-  --pink: #E87D9B;
-  --green: #3D8A4E;
-  --blue: #2D5FA6;
-  --cream: #F5EDD8;
-  --dark: #1A1410;
-  --white: #FDFAF3;
+  /* Paleta: negro, rosa pastel, verde lima y celeste */
+  --dark: #0B0B0B;      /* negro */
+  --pink: #F9B9D3;      /* rosa pastel */
+  --lime: #C5F23A;      /* verde lima */
+  --sky: #8CD3F5;       /* celeste */
+  --cream: #FFF1F7;     /* rosa muy claro para fondos */
+  --white: #FFFFFF;
   --font-display: 'Bricolage Grotesque', sans-serif;
   --font-body: 'Roboto', sans-serif;
 }
@@ -25,7 +24,8 @@ img { display: block; max-width: 100%; }
 
 .cursor {
   width: 16px; height: 16px;
-  background: var(--orange);
+  background: var(--pink);
+  border: 1.5px solid var(--dark);
   border-radius: 50%;
   position: fixed;
   pointer-events: none;
@@ -33,9 +33,8 @@ img { display: block; max-width: 100%; }
   left: 0; top: 0;
   transform: translate(-50%, -50%);
   transition: width 0.15s, height 0.15s, background 0.15s;
-  mix-blend-mode: multiply;
 }
-.cursor.big { width: 52px; height: 52px; background: var(--yellow); }
+.cursor.big { width: 52px; height: 52px; background: var(--lime); }
 
 .fade-in {
   opacity: 0;
@@ -90,10 +89,18 @@ img { display: block; max-width: 100%; }
   font-family: var(--font-body);
 }
 .btn-primary { background: var(--dark); color: var(--white); }
-.btn-primary:hover { background: var(--orange); border-color: var(--orange); }
+.btn-primary:hover { background: var(--pink); border-color: var(--dark); color: var(--dark); }
 .btn-secondary { background: transparent; color: var(--dark); }
-.btn-secondary:hover { background: var(--yellow); }
+.btn-secondary:hover { background: var(--lime); }
 .btn-white { background: var(--white); color: var(--dark); border-color: var(--white); }
-.btn-white:hover { background: var(--yellow); border-color: var(--yellow); }
+.btn-white:hover { background: var(--lime); border-color: var(--lime); }
 .btn-outline-white { background: transparent; color: var(--white); border-color: var(--white); }
 .btn-outline-white:hover { background: rgba(255,255,255,0.15); }
+.btn-dark { background: var(--dark); color: var(--white); border-color: var(--dark); }
+.btn-dark:hover { background: var(--lime); color: var(--dark); }
+.btn-outline-dark { background: transparent; color: var(--dark); border-color: var(--dark); }
+.btn-outline-dark:hover { background: var(--white); }
+
+/* Resaltado tipo marcador para acentos sobre fondos claros */
+.hl-pink { background: linear-gradient(transparent 55%, var(--pink) 55%); }
+.hl-lime { background: linear-gradient(transparent 55%, var(--lime) 55%); }

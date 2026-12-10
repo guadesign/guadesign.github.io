@@ -88,7 +88,7 @@ export const labels = {
   navContacto:    { es: 'Contacto',    en: 'Contact' },
 
   heroTag:   { es: 'Disponible para proyectos freelance, part time & full time', en: 'Available for freelance, part time & full time projects' },
-  heroFrase: { es: 'Diseño que se ve bien y funciona mejor.', en: 'Design that looks good and works even better.' },
+  heroTitulo: { es: 'Licenciada en Diseño Multimedial', en: 'Bachelor in Multimedia Design' },
   heroCta1:  { es: 'Ver proyectos', en: 'View projects' },
   heroCta2:  { es: 'Hablemos', en: 'Get in touch' },
 
@@ -105,6 +105,7 @@ export const labels = {
   expLabel:   { es: '03 — Trayectoria',       en: '03 — Experience' },
   expTitulo:  { es: 'Experiencia profesional', en: 'Professional experience' },
   expVerPost: { es: 'Ver post', en: 'View post' },
+  expVerMas:  { es: 'Mirá todo mi trabajo:', en: 'See all my work:' },
 
   contactoSub: { es: 'Estoy disponible para proyectos freelance, part time y full time.', en: 'Available for freelance, part time and full time projects.' },
   footer: { es: '2026 Guada Eguiazabal — Diseñadora Multimedial, Tucumán, Argentina', en: '2026 Guada Eguiazabal — Multimedia Designer, Tucuman, Argentina' },
@@ -113,13 +114,17 @@ export const labels = {
 export const experiencia = [
   {
     id: 1,
-    periodo: { es: 'Sept 2025 — Presente', en: 'Sept 2025 — Present' },
+    periodo: { es: 'Ago 2025 — Presente', en: 'Aug 2025 — Present' },
     nombre: 'Grupo Prowork',
     rol: { es: 'Diseñadora gráfica', en: 'Graphic Designer' },
     desc: {
-      es: 'Responsable de la definición y evolución de la identidad visual de la marca para Argentina y Chile. Diseño y producción de contenido para redes sociales, motion graphics, catálogos y materiales comerciales. Desarrollo de recursos visuales para equipos de marketing y ventas, adaptando campañas a formatos digitales e impresos.',
-      en: 'Responsible for defining and evolving the brand\'s visual identity for Argentina and Chile. Design and production of social media content, motion graphics, catalogs and commercial materials. Development of visual assets for marketing and sales teams, adapting campaigns across digital and print formats.',
+      es: 'Gestiono de forma autónoma el diseño y el contenido de la marca en Argentina y Chile, y soy responsable de la evolución de su identidad visual. Sostengo un flujo constante de contenido (feed, historias, reels y mailing semanal), motion graphics, catálogos y fichas técnicas. Diseño los banners de la web, el Marketing Review del equipo comercial e imágenes de producto y mockups con diseño e IA.',
+      en: 'I independently manage the brand\'s design and content for Argentina and Chile, and I\'m responsible for evolving its visual identity. I keep a steady flow of content (feed, stories, reels and a weekly newsletter), motion graphics, catalogs and product sheets. I design the website banners, the sales team\'s Marketing Review, and product images and mockups using design and AI tools.',
     },
+    links: [
+      { label: { es: 'Instagram de Prowork', en: 'Prowork on Instagram' }, url: 'https://www.instagram.com/prowork.merchandising/' },
+      { label: { es: 'Banners en la web de Prowork', en: 'Banners on the Prowork website' }, url: 'https://argentina.grupoprowork.com/' },
+    ],
     posts: [
       { img: pw1, url: 'https://www.instagram.com/prowork.merchandising/p/DRmd0p4CNnH/' },
       { img: pw2, url: 'https://www.instagram.com/p/DTsQUCnAXC8/' },
@@ -129,12 +134,12 @@ export const experiencia = [
   },
   {
     id: 2,
-    periodo: { es: 'Sept 2024 — Sept 2025', en: 'Sept 2024 — Sept 2025' },
+    periodo: { es: 'Sept 2024 — Ago 2025', en: 'Sept 2024 — Aug 2025' },
     nombre: 'Grupo Flash',
     rol: { es: 'Diseñadora gráfica', en: 'Graphic Designer' },
     desc: {
-      es: 'Desarrollo de piezas gráficas y contenido digital para las distintas unidades de negocio del grupo en Argentina, Bolivia y la región NOA. Creación de la identidad visual inicial de Grupo Flash, incluyendo logotipo, sistema visual básico y aplicaciones institucionales. Producción de contenido para redes en coordinación con marketing y community manager.',
-      en: 'Development of graphic pieces and digital content for the group\'s different business units across Argentina, Bolivia and the NOA region. Created the initial visual identity for Grupo Flash, including logo, basic visual system and institutional applications. Social media content production in coordination with marketing and community management teams.',
+      es: 'Creé desde cero la identidad visual de Grupo Flash (logotipo, sistema visual y aplicaciones institucionales). Estuve a cargo de todo el motion y video de las tres marcas del grupo (Flash, Logísticas Especiales y Mis Envíos), incluyendo filmación y edición de reels y carruseles. Diseñé la estrategia de contenido de Mis Envíos (Argentina y Bolivia) y la papelería impresa de las tres marcas.',
+      en: 'I created Grupo Flash\'s visual identity from scratch (logo, visual system and institutional applications). I handled all motion and video for the group\'s three brands (Flash, Logísticas Especiales and Mis Envíos), including shooting and editing reels and carousels. I designed the content strategy for Mis Envíos (Argentina and Bolivia) and the print stationery for all three brands.',
     },
     posts: [
       { img: flash1, url: 'https://www.instagram.com/p/DIy7yJiuhGk/' },

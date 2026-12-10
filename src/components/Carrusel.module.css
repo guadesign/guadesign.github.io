@@ -46,7 +46,7 @@
   text-align: center;
   transition: background 0.2s;
 }
-.placeholder:hover { background: var(--yellow); }
+.placeholder:hover { background: var(--lime); }
 .placeholder span {
   font-size: 0.75rem;
   opacity: 0.6;
@@ -68,7 +68,7 @@
   transition: background 0.2s;
   box-shadow: 0 2px 8px rgba(0,0,0,0.2);
 }
-.btn:hover { background: var(--orange); }
+.btn:hover { background: var(--pink); color: var(--dark); }
 .prev { left: -20px; }
 .next { right: -20px; }
 

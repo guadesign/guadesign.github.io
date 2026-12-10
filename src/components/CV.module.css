@@ -15,7 +15,7 @@
 
 /* HEADER */
 .header {
-  background: var(--yellow);
+  background: var(--dark);
   padding: 3rem 3.5rem 2.5rem;
   display: flex;
   justify-content: space-between;
@@ -28,37 +28,35 @@
   font-weight: 900;
   font-style: italic;
   line-height: 0.95;
-  color: var(--dark);
+  color: var(--white);
   margin-bottom: 0.6rem;
 }
 
 .subtitulo {
-  font-size: 0.85rem;
+  font-size: 1rem;
   font-weight: 700;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: var(--dark);
-  opacity: 0.7;
+  color: var(--pink);
 }
 
 .star {
   font-size: 7rem;
   line-height: 1;
-  color: var(--orange);
-  opacity: 0.9;
+  color: var(--lime);
   margin-top: -1rem;
 }
 
 /* BODY */
 .body {
   display: grid;
-  grid-template-columns: 320px 1fr;
+  grid-template-columns: 360px 1fr;
   min-height: 600px;
 }
 
 /* COLUMNA IZQUIERDA */
 .colLeft {
-  background: #f5edd8cc;
+  background: var(--cream);
   padding: 2.5rem 2rem;
   border-right: 1.5px solid rgba(0,0,0,0.06);
   display: flex;
@@ -74,10 +72,12 @@
 
 .secTitulo {
   font-family: var(--font-display);
-  font-size: 1.1rem;
+  font-size: 1.3rem;
   font-weight: 900;
   font-style: italic;
-  color: var(--orange);
+  color: var(--dark);
+  align-self: flex-start;
+  background: linear-gradient(transparent 55%, var(--lime) 55%);
   margin-bottom: 0.4rem;
   text-transform: lowercase;
 }
@@ -91,28 +91,28 @@
 
 .contactList li a,
 .contactList li span {
-  font-size: 0.82rem;
+  font-size: 0.98rem;
   color: var(--dark);
   text-decoration: none;
   line-height: 1.5;
   word-break: break-all;
   transition: color 0.2s;
 }
-.contactList li a:hover { color: var(--orange); }
+.contactList li a:hover { background: var(--pink); }
 
 .sobreTexto {
-  font-size: 0.85rem;
+  font-size: 1rem;
   line-height: 1.7;
   color: #444;
 }
 
 .formTitulo {
-  font-size: 0.88rem;
+  font-size: 1.02rem;
   font-weight: 700;
   color: var(--dark);
 }
 .formLugar {
-  font-size: 0.8rem;
+  font-size: 0.95rem;
   color: #666;
   line-height: 1.5;
 }
@@ -124,13 +124,13 @@
 }
 
 .skillChip {
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   font-weight: 600;
   color: var(--dark);
 }
 
 .idioma {
-  font-size: 0.85rem;
+  font-size: 1rem;
   color: var(--dark);
   line-height: 1.6;
 }
@@ -145,7 +145,7 @@
 
 .colRight .secTitulo {
   margin-bottom: 1.5rem;
-  font-size: 1.3rem;
+  font-size: 1.55rem;
 }
 
 .expBloque {
@@ -168,20 +168,21 @@
 }
 
 .expRol {
-  font-size: 0.95rem;
+  font-size: 1.12rem;
   font-weight: 700;
   color: var(--dark);
 }
 
 .expEmpresa {
-  font-size: 0.78rem;
-  color: var(--orange);
+  font-size: 0.95rem;
+  color: var(--dark);
+  opacity: 0.65;
   font-weight: 600;
   margin-top: 0.1rem;
 }
 
 .expPeriodo {
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #888;
@@ -196,9 +197,9 @@
 }
 
 .expItems li {
-  font-size: 0.85rem;
+  font-size: 1rem;
   line-height: 1.65;
-  color: #444;
+  color: #333;
   padding-left: 1rem;
   position: relative;
 }
@@ -206,9 +207,30 @@
   content: '•';
   position: absolute;
   left: 0;
-  color: var(--orange);
+  color: var(--sky);
   font-weight: 700;
 }
+
+.expLinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.expLinksLabel { font-size: 0.92rem; color: #555; }
+.expLink {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--dark);
+  text-decoration: none;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  background: var(--pink);
+  transition: background 0.2s;
+}
+.expLink:nth-of-type(2) { background: var(--sky); }
+.expLink:hover { background: var(--lime); }
 
 /* RESPONSIVE */
 @media (max-width: 768px) {

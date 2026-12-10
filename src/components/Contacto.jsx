@@ -13,13 +13,13 @@ export default function Contacto({ lang }) {
         </h2>
         <p className={styles.sub}>{labels.contactoSub[lang]}</p>
         <div className={styles.links}>
-          <a href="mailto:mguadalupeeguiazabal@gmail.com" className="btn btn-white">
+          <a href="mailto:mguadalupeeguiazabal@gmail.com" className="btn btn-dark">
             mguadalupeeguiazabal@gmail.com
           </a>
-          <a href="https://www.behance.net/itsmeguadi" target="_blank" rel="noreferrer" className="btn btn-outline-white">
+          <a href="https://www.behance.net/itsmeguadi" target="_blank" rel="noreferrer" className="btn btn-outline-dark">
             Behance
           </a>
-          <a href="https://www.linkedin.com/in/mgeguiazabal" target="_blank" rel="noreferrer" className="btn btn-outline-white">
+          <a href="https://www.linkedin.com/in/mgeguiazabal" target="_blank" rel="noreferrer" className="btn btn-outline-dark">
             LinkedIn
           </a>
         </div>

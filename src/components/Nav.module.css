@@ -27,7 +27,7 @@
   text-transform: uppercase;
   transition: color 0.2s;
 }
-.links a:hover { color: var(--orange); }
+.links a:hover { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; text-underline-offset: 4px; }
 
 .backBtn {
   background: none;
@@ -42,7 +42,7 @@
   transition: color 0.2s;
   padding: 0;
 }
-.backBtn:hover { color: var(--orange); }
+.backBtn:hover { text-decoration: underline; text-decoration-color: var(--pink); text-decoration-thickness: 3px; }
 
 .rightBtns {
   display: flex;
@@ -53,7 +53,7 @@
 
 .langBtn {
   background: none;
-  border: 1px solid #ddd;
+  border: 1px solid #e2e2e2;
   border-radius: 999px;
   padding: 0.35rem 0.9rem;
   font-family: var(--font-body);
@@ -70,7 +70,7 @@
 .langBtn:hover { border-color: var(--dark); }
 
 .langDivider { opacity: 0.25; }
-.activeLang { color: var(--orange); }
+.activeLang { background: var(--lime); padding: 0 0.25rem; border-radius: 4px; }
 
 .cvBtn {
   background: var(--dark);
@@ -87,8 +87,8 @@
   transition: all 0.2s;
   white-space: nowrap;
 }
-.cvBtn:hover { background: var(--orange); border-color: var(--orange); }
-.cvBtnActive { background: var(--orange); border-color: var(--orange); }
+.cvBtn:hover { background: var(--pink); color: var(--dark); }
+.cvBtnActive { background: var(--pink); color: var(--dark); }
 
 @media (max-width: 768px) {
   .nav { padding: 0.75rem 1rem; flex-wrap: nowrap; }

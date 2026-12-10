@@ -1,47 +1,64 @@
 import React from 'react'
 import styles from './CV.module.css'
 
+const proworkLinks = {
+  es: [
+    { texto: 'Instagram de Prowork', url: 'https://www.instagram.com/prowork.merchandising/' },
+    { texto: 'Banners en la web de Prowork', url: 'https://argentina.grupoprowork.com/' },
+  ],
+  en: [
+    { texto: 'Prowork on Instagram', url: 'https://www.instagram.com/prowork.merchandising/' },
+    { texto: 'Banners on the Prowork website', url: 'https://argentina.grupoprowork.com/' },
+  ],
+}
+
 const cvData = {
   es: {
-    subtitulo: 'Diseñadora Multimedial',
+    subtitulo: 'Licenciada en Diseño Multimedial',
     contactoTitulo: 'contacto',
     items: [
-      { icon: 'be', texto: 'behance.com/itsmeguadi', url: 'https://behance.net/itsmeguadi' },
-      { icon: '@', texto: 'mguadalupeeguiazabal@gmail.com', url: 'mailto:mguadalupeeguiazabal@gmail.com' },
-      { icon: 'tel', texto: '+54 9 3814457642', url: 'tel:+5493814457642' },
       { icon: 'web', texto: 'guadesign.github.io', url: 'https://guadesign.github.io' },
+      { icon: 'be', texto: 'behance.net/itsmeguadi', url: 'https://behance.net/itsmeguadi' },
+      { icon: 'in', texto: 'linkedin.com/in/mgeguiazabal', url: 'https://www.linkedin.com/in/mgeguiazabal' },
+      { icon: '@', texto: 'mguadalupeeguiazabal@gmail.com', url: 'mailto:mguadalupeeguiazabal@gmail.com' },
+      { icon: 'tel', texto: '+54 381 445 7642', url: 'tel:+5493814457642' },
       { icon: 'loc', texto: 'San Miguel de Tucumán, Argentina', url: null },
     ],
-    sobreTitulo: 'sobre mí',
-    sobreTexto: 'Soy diseñadora multimedial con más de 3 años de experiencia en identidad visual, motion design y contenido para redes sociales. Trabajé en contextos de empresa y freelance, gestionando múltiples marcas en simultáneo y colaborando con equipos de marketing. Domino la suite Adobe completa y tengo criterio estético, atención al detalle y capacidad de adaptarme a distintos lenguajes de marca.',
+    sobreTitulo: 'resumen profesional',
+    sobreTexto: 'Soy diseñadora multimedial con más de 3 años de experiencia en identidad visual, contenido digital y motion graphics. Trabajé con público B2B2C, gestionando marcas en equipo y de forma autónoma. Uso Adobe Suite para asegurar consistencia visual, mantener una producción constante y crear contenido que capta audiencias.',
     formacionTitulo: 'formación',
     formacion: [
-      { titulo: 'Licenciatura en Diseño Multimedial', lugar: 'Universidad del Norte Santo Tomás de Aquino (UNSTA)' },
+      { titulo: 'Licenciatura en Diseño Multimedial', lugar: 'Universidad del Norte Santo Tomás de Aquino (UNSTA) · Finalización 2023' },
     ],
-    habilidadesTitulo: 'habilidades',
-    habilidades: ['Illustrator', 'InDesign', 'Photoshop', 'Figma', 'After Effects', 'Canva', 'Premiere Pro', 'CapCut'],
-    idiomaTitulo: 'idioma',
+    habilidadesTitulo: 'habilidades técnicas',
+    habilidades: ['Illustrator', 'Photoshop', 'After Effects', 'InDesign', 'Premiere Pro', 'Canva', 'CapCut', 'Herramientas IA', 'Marketing'],
+    idiomaTitulo: 'idiomas',
     idiomas: [{ lang: 'Inglés', nivel: 'C1' }, { lang: 'Español', nivel: 'nativo' }],
-    expTitulo: 'experiencia',
+    expTitulo: 'experiencia profesional',
+    verTrabajo: 'Mirá el trabajo:',
     experiencia: [
       {
         rol: 'Diseñadora Gráfica',
         empresa: 'Grupo Prowork',
-        periodo: 'Sept 2025 — Presente',
+        periodo: 'Ago 2025 — Actualidad',
+        links: proworkLinks.es,
         items: [
-          'Responsable de la definición y evolución de la identidad visual de la marca para Argentina y Chile.',
-          'Diseño y producción de contenido para redes sociales, motion graphics, catálogos y materiales comerciales.',
-          'Desarrollo de recursos visuales para equipos de marketing y ventas, adaptando campañas a formatos digitales e impresos.',
+          'Gestiono de forma autónoma el diseño y contenido de la marca en Argentina y Chile, tras la salida de la responsable del área.',
+          'Sostengo un flujo constante de contenido (feed, historias, reels y mailing semanal), motion graphics, catálogos y fichas técnicas.',
+          'Diseño el Marketing Review del equipo comercial: fechas clave, ferias y mensajes de contacto.',
+          'Creo imágenes de producto y mockups con diseño e IA, diseño banners y propongo mejoras visuales para la web y sus recursos comerciales.',
+          'Responsable de la evolución de la identidad visual de la marca.',
         ],
       },
       {
         rol: 'Diseñadora Gráfica',
         empresa: 'Grupo Flash',
-        periodo: 'Sept 2024 — Sept 2025',
+        periodo: 'Sept 2024 — Ago 2025',
         items: [
-          'Desarrollo de piezas gráficas y contenido digital para las distintas unidades de negocio del grupo en Argentina, Bolivia y la región NOA.',
-          'Creación de la identidad visual inicial de Grupo Flash, incluyendo logotipo, sistema visual básico y aplicaciones institucionales para comunicación corporativa.',
-          'Producción de contenido para redes sociales y materiales de comunicación en coordinación con equipos de marketing y community manager.',
+          'Creé desde cero la identidad visual de Grupo Flash (logotipo, sistema visual y aplicaciones institucionales), sentando las bases de su comunicación corporativa.',
+          'Estuve a cargo de todo el motion y video de las tres marcas del grupo (Flash, Logísticas Especiales y Mis Envíos), incluyendo filmación y edición de reels y carruseles.',
+          'Diseñé la estrategia de contenido de Mis Envíos (Argentina y Bolivia) con cadencia mensual.',
+          'Diseñé la papelería impresa de las tres marcas, con foco en folletería para Logísticas Especiales.',
         ],
       },
       {
@@ -49,52 +66,59 @@ const cvData = {
         empresa: 'Servicios CEO, UNSTA',
         periodo: 'Jun 2022 — Oct 2023',
         items: [
-          'Diseño y producción de contenido multimedia para campañas institucionales, admisiones y comunicación universitaria.',
-          'Desarrollo de piezas gráficas, animaciones, videos y recursos adaptados a múltiples plataformas y públicos.',
+          'Produje junto con el equipo de diseño contenido multimedia (campañas de admisión, spots, GIFs y videos) que sostuvo la comunicación institucional de la universidad durante más de un año.',
+          'Diseñé piezas gráficas para comunicación interna y externa, entregando en múltiples formatos sin frenar el ritmo de publicación de la institución.',
+          'Sostuve alta producción de piezas bajo plazos ajustados, con entregas constantes en un entorno de alta demanda.',
         ],
       },
     ],
   },
   en: {
-    subtitulo: 'Multimedia Designer',
+    subtitulo: 'Bachelor in Multimedia Design',
     contactoTitulo: 'contact',
     items: [
       { icon: 'web', texto: 'guadesign.github.io', url: 'https://guadesign.github.io' },
-      { icon: 'be', texto: 'behance.com/itsmeguadi', url: 'https://behance.net/itsmeguadi' },
+      { icon: 'be', texto: 'behance.net/itsmeguadi', url: 'https://behance.net/itsmeguadi' },
+      { icon: 'in', texto: 'linkedin.com/in/mgeguiazabal', url: 'https://www.linkedin.com/in/mgeguiazabal' },
       { icon: '@', texto: 'mguadalupeeguiazabal@gmail.com', url: 'mailto:mguadalupeeguiazabal@gmail.com' },
-      { icon: 'tel', texto: '+54 9 3814457642', url: 'tel:+5493814457642' },
-      { icon: 'loc', texto: 'San Miguel de Tucuman, Argentina', url: null },
+      { icon: 'tel', texto: '+54 381 445 7642', url: 'tel:+5493814457642' },
+      { icon: 'loc', texto: 'San Miguel de Tucumán, Argentina', url: null },
     ],
-    sobreTitulo: 'about me',
-    sobreTexto: "I'm a multimedia designer with over 3 years of experience in visual identity, motion design and social media content. I've worked in agency, corporate and freelance environments, managing multiple brands simultaneously and collaborating with marketing teams. I'm proficient in the full Adobe suite and bring aesthetic sensibility, attention to detail and adaptability across different brand languages.",
+    sobreTitulo: 'professional summary',
+    sobreTexto: "I'm a multimedia designer with 3+ years of experience in visual identity, digital content and motion graphics. I've worked with B2B2C audiences, managing brands both as part of a team and independently. I use the Adobe Suite to ensure visual consistency, keep production steady and create content that captures audiences.",
     formacionTitulo: 'education',
     formacion: [
-      { titulo: "Bachelor's in Multimedia Design", lugar: 'Universidad del Norte Santo Tomas de Aquino (UNSTA)' },
+      { titulo: "Bachelor's Degree in Multimedia Design", lugar: 'Universidad del Norte Santo Tomás de Aquino (UNSTA) · Graduated 2023' },
     ],
-    habilidadesTitulo: 'skills',
-    habilidades: ['Illustrator', 'InDesign', 'Photoshop', 'Figma', 'After Effects', 'Canva', 'Premiere Pro', 'CapCut'],
-    idiomaTitulo: 'language',
+    habilidadesTitulo: 'technical skills',
+    habilidades: ['Illustrator', 'Photoshop', 'After Effects', 'InDesign', 'Premiere Pro', 'Canva', 'CapCut', 'AI tools', 'Marketing'],
+    idiomaTitulo: 'languages',
     idiomas: [{ lang: 'English', nivel: 'C1' }, { lang: 'Spanish', nivel: 'native' }],
     expTitulo: 'work experience',
+    verTrabajo: 'See the work:',
     experiencia: [
       {
         rol: 'Graphic Designer',
         empresa: 'Grupo Prowork',
-        periodo: 'Sept 2025 — Present',
+        periodo: 'Aug 2025 — Present',
+        links: proworkLinks.en,
         items: [
-          'Responsible for defining and evolving the brand\'s visual identity for Argentina and Chile.',
-          'Design and production of social media content, motion graphics, catalogs and commercial materials.',
-          'Development of visual assets for marketing and sales teams, adapting campaigns across digital and print formats.',
+          "I independently manage the brand's design and content for Argentina and Chile, following the departure of the area lead.",
+          'I keep a steady flow of content (feed, stories, reels and a weekly newsletter), motion graphics, catalogs and product sheets.',
+          "I design the sales team's Marketing Review: key dates, trade fairs and outreach messages.",
+          'I create product images and mockups with design and AI tools, design website banners and propose visual improvements for the site and its sales resources.',
+          "Responsible for evolving the brand's visual identity.",
         ],
       },
       {
         rol: 'Graphic Designer',
         empresa: 'Grupo Flash',
-        periodo: 'Sept 2024 — Sept 2025',
+        periodo: 'Sept 2024 — Aug 2025',
         items: [
-          'Development of graphic pieces and digital content for the group\'s business units across Argentina, Bolivia and the NOA region.',
-          'Created the initial visual identity for Grupo Flash, including logo, basic visual system and institutional applications for corporate communication.',
-          'Social media content production in coordination with marketing and community management teams.',
+          "Created Grupo Flash's visual identity from scratch (logo, visual system and institutional applications), laying the foundations of its corporate communication.",
+          "Handled all motion and video for the group's three brands (Flash, Logísticas Especiales and Mis Envíos), including shooting and editing reels and carousels.",
+          'Designed the monthly content strategy for Mis Envíos (Argentina and Bolivia).',
+          'Designed print stationery for all three brands, with a focus on brochures for Logísticas Especiales.',
         ],
       },
       {
@@ -102,8 +126,9 @@ const cvData = {
         empresa: 'Servicios CEO, UNSTA',
         periodo: 'Jun 2022 — Oct 2023',
         items: [
-          'Design and production of multimedia content for institutional campaigns, admissions and university communications.',
-          'Development of graphic pieces, animations, videos and assets adapted to multiple platforms and audiences.',
+          "Produced multimedia content with the design team (admission campaigns, spots, GIFs and videos) that sustained the university's institutional communication for over a year.",
+          'Designed graphic pieces for internal and external communication, delivering in multiple formats without slowing the institution’s publishing pace.',
+          'Kept up high output under tight deadlines, delivering consistently in a high-demand environment.',
         ],
       },
     ],
@@ -194,6 +219,16 @@ export default function CV({ lang }) {
                     <li key={j}>{item}</li>
                   ))}
                 </ul>
+                {exp.links && (
+                  <div className={styles.expLinks}>
+                    <span className={styles.expLinksLabel}>{d.verTrabajo}</span>
+                    {exp.links.map((l, j) => (
+                      <a key={j} href={l.url} target="_blank" rel="noreferrer" className={styles.expLink}>
+                        {l.texto} ↗
+                      </a>
+                    ))}
+                  </div>
+                )}
               </div>
             ))}
           </div>

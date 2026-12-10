@@ -1,6 +1,6 @@
 .contacto {
-  background: var(--orange);
-  color: var(--white);
+  background: var(--pink);
+  color: var(--dark);
   padding: 6rem 3rem;
   text-align: center;
 }
@@ -12,7 +12,7 @@
   line-height: 1;
   margin-bottom: 1.5rem;
 }
-.h2 em { font-style: italic; color: var(--yellow); }
+.h2 em { font-style: italic; color: var(--dark); background: linear-gradient(transparent 58%, var(--lime) 58%); }
 
 .sub {
   font-size: 1.1rem;

@@ -16,6 +16,16 @@ export default function Experiencia({ lang }) {
             </div>
             <span className={styles.rol}>{exp.rol[lang]}</span>
             <p className={styles.desc}>{exp.desc[lang]}</p>
+            {exp.links && exp.links.length > 0 && (
+              <div className={styles.links}>
+                <span className={styles.linksLabel}>{labels.expVerMas[lang]}</span>
+                {exp.links.map((l, i) => (
+                  <a key={i} href={l.url} target="_blank" rel="noopener noreferrer" className={styles.linkBtn}>
+                    {l.label[lang]} ↗
+                  </a>
+                ))}
+              </div>
+            )}
             {exp.posts && exp.posts.length > 0 && (
               <div className={styles.instagramGrid}>
                 {exp.posts.map((post, index) => (

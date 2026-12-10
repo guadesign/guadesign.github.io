@@ -47,7 +47,7 @@
 .rol {
   display: block;
   font-size: 0.95rem;
-  color: var(--yellow);
+  color: var(--lime);
   font-weight: 600;
   margin-bottom: 1rem;
 }
@@ -60,6 +60,33 @@
   margin-bottom: 2.5rem;
 }
 
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: -1rem 0 2.5rem;
+}
+.linksLabel {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin-right: 0.25rem;
+}
+.linkBtn {
+  display: inline-block;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--dark);
+  background: var(--pink);
+  border: 2px solid var(--pink);
+  transition: background 0.2s, border-color 0.2s;
+}
+.linkBtn:nth-of-type(2) { background: var(--sky); border-color: var(--sky); }
+.linkBtn:hover { background: var(--lime); border-color: var(--lime); }
+
 .instagramGrid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
@@ -71,7 +98,7 @@
   aspect-ratio: 1 / 1;
   border-radius: 10px;
   overflow: hidden;
-  background: #2a2a2a;
+  background: #1c1c1c;
   display: block;
   transition: transform 0.3s, box-shadow 0.3s;
 }
@@ -113,7 +140,34 @@
 @media (max-width: 768px) {
   .experiencia { padding: 4rem 1.5rem; }
   .block { margin-bottom: 3rem; padding-bottom: 3rem; }
-  .instagramGrid { grid-template-columns: repeat(2, 1fr); }
+  .links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin: -1rem 0 2.5rem;
+}
+.linksLabel {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  margin-right: 0.25rem;
+}
+.linkBtn {
+  display: inline-block;
+  padding: 0.55rem 1.2rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--dark);
+  background: var(--pink);
+  border: 2px solid var(--pink);
+  transition: background 0.2s, border-color 0.2s;
+}
+.linkBtn:nth-of-type(2) { background: var(--sky); border-color: var(--sky); }
+.linkBtn:hover { background: var(--lime); border-color: var(--lime); }
+
+.instagramGrid { grid-template-columns: repeat(2, 1fr); }
   .nombre { font-size: 1.3rem; }
   .overlay { background: rgba(0,0,0,0.15); opacity: 1; }
 }

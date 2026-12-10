@@ -21,10 +21,10 @@ function InstagramPost({ url }) {
   if (failed) {
     return (
       <a href={url} target="_blank" rel="noreferrer" className={styles.placeholder}>
-        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--orange)" strokeWidth="1.5">
+        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--dark)" strokeWidth="1.5">
           <rect x="2" y="2" width="20" height="20" rx="5"/>
           <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="1" fill="var(--orange)" stroke="none"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="var(--dark)" stroke="none"/>
         </svg>
         <span>Ver en Instagram</span>
       </a>

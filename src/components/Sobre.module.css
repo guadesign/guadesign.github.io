@@ -17,7 +17,7 @@
   font-weight: 900;
   line-height: 1.1;
 }
-.h2 em { color: var(--yellow); font-style: italic; }
+.h2 em { color: var(--pink); font-style: italic; }
 
 .contenidoCol { display: flex; flex-direction: column; gap: 2rem; }
 
@@ -40,7 +40,7 @@
   font-size: 0.85rem;
   transition: all 0.2s;
 }
-.chip:hover { border-color: var(--yellow); color: var(--yellow); }
+.chip:hover { border-color: var(--lime); color: var(--lime); }
 
 @media (max-width: 768px) {
   .sobre { padding: 4rem 1.5rem; }

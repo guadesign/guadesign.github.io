@@ -19,7 +19,7 @@
 }
 
 .card {
-  border: 1.5px solid #d5d0c8;
+  border: 1.5px solid #ececec;
   border-radius: 14px;
   overflow: hidden;
   background: var(--white);
